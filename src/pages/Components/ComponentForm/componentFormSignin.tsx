@@ -1,0 +1,46 @@
+import {useContext} from  "react";
+import {useState, useEffect} from "react";
+import Input from "../ComponentsInput/componentInput";
+import Styles from "./FormSignin.module.css";
+
+
+function FormSignin(){
+  const [name, setName] = useState("");
+  const [pass, setPass] = useState("");
+
+  const handleChangeName = (event: React.ChangeEvent<HTMLInputElement>) => {
+    setName(event.target.value);
+  }; 
+  const handleChangePass = (e : React.ChangeEvent<HTMLInputElement>) => {
+    setPass(e.target.value);
+  }
+  const handleSubmit = (e : React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    // gửi request lấy tất cả các tài khoảng và mật khẩu
+    // check tài khoản có tồn tại tròng csdl
+    // so sánh với mật khậu
+    
+  }
+  return (
+  <form action="" className={Styles.form} onSubmit={handleSubmit}>
+    <h3>Đăng nhập</h3>  
+      <Input
+        label="Tên đăng nhập"
+        type="text"
+        placeholder="Enter your name"
+        value={name}
+        onChange={handleChangeName}
+      />
+      <Input
+        label="Mật khẩu"
+        type="password"
+        placeholder="Enter your password"
+        value={pass}
+        onChange={handleChangePass}
+      />
+      <br />
+      <button type="submit">Đăng Nhập</button>
+  </form>
+  )
+}
+export default FormSignin; 
