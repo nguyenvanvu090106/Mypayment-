@@ -1,0 +1,89 @@
+
+
+.card {
+  /* Tạo khung viền và bóng đổ để "nâng" thẻ lên */
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  /* Bo tròn các góc */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  /* Cài đặt kích thước và nền */
+  width: 300px;
+  /* Bạn có thể thay đổi kích thước này */
+  background-color: #ffffff;
+  overflow: hidden;
+  /* Giúp bo tròn góc ảnh bên trong */
+
+  /* Hiệu ứng khi di chuột */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  /* Nhấc thẻ lên một chút */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+  /* Bóng đổ rõ hơn */
+}
+
+.cardImage {
+  width: 100%;
+  /* Ảnh tự động vừa với chiều rộng thẻ */
+  height: 180x;
+  /* Đặt chiều cao cố định cho tất cả ảnh */
+  object-fit: cover;
+  /* Đảm bảo ảnh lấp đầy khung mà không bị méo */
+}
+
+.cardContent {
+  padding: 20px;
+  /* Khoảng đệm cho nội dung bên trong */
+  text-align: left;
+  /* Căn lề trái cho gọn gàng */
+}
+
+.cardName {
+  font-size: 1.25rem;
+  /* 20px */
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 8px;
+  /* Chống tràn chữ nếu tên quá dài */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cardPrice {
+  font-size: 1.1rem;
+  /* 18px */
+  color: #d9534f;
+  /* Màu đỏ cho giá */
+  font-weight: bold;
+  margin-bottom: 16px;
+  display: block;
+  /* Giúp giá nằm trên một hàng riêng */
+}
+
+.cardButton {
+  /* Thiết kế nút bấm */
+  background-color: #007bff;
+  /* Màu xanh dương */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 16px;
+
+  font-size: 1rem;
+  /* 16px */
+  font-weight: 500;
+
+  width: 100%;
+  /* Nút bấm chiếm toàn bộ chiều rộng */
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cardButton:hover {
+  background-color: #0056b3;
+  /* Màu xanh đậm hơn khi di chuột */
+}

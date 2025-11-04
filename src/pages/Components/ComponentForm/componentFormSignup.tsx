@@ -47,7 +47,7 @@ function FormSignup() {
       email : email,
       pass : pass
     }
-    fetch("http://localhost:3000/api/auth/login", {method : "POST", body : JSON.stringify(data)});
+    // fetch("http://localhost:3000/api/auth/login", {method : "POST", body : JSON.stringify(data)});
     
     navigate("/signin"); 
 
@@ -90,7 +90,9 @@ function FormSignup() {
       <br />
       <button type="submit">Đăng ký tài khoản</button>
       <br />
-      <h4 style={{display:"inline"}}>Hoặc</h4><h4 className={Styles.link}><Link to="/signin">Đăng nhập</Link></h4>
+      <h4 style={{display:"inline"}}>
+      Đã có tài khoảng?</h4>
+      <h4 className={Styles.link} style={ {display:"inline"}}><Link to="/signin">Đăng nhập</Link></h4>
     </form>
   );
 }

@@ -1,0 +1,40 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  /* khoảng cách giữa các link */
+  background-color: #d9534f;
+  padding: 15px 0;
+  position: fixed;
+  /* giữ navbar cố định trên cùng */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  /* để nằm trên nội dung */
+}
+
+
+.home {
+  background-color: #e9e3e7;
+  min-height: 100vh;
+  padding-top: 70px;
+  /* 👈 đẩy nội dung xuống dưới navbar */
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px; 
+}

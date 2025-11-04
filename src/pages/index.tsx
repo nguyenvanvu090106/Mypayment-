@@ -1,6 +1,10 @@
-export {default as Home} from './Home/ComponetHome'; 
-export {default as Signin} from './singin/ComponentSignin';
-export {default as Signup} from './signup/ComponentSignup';
+export {default as Home} from './Home/HomePage'; 
+export {default as Signin} from './singin/SigninPage';
+export {default as Signup} from './signup/SignupPage';
 export {default as FormSignin} from './Components/ComponentForm/componentFormSignin';
 export {default as FormSignup} from './Components/ComponentForm/componentFormSignup';
-export {default as Item} from './Components/ComponentItem/Item';
+export {default as Item} from './Components/ComponentHomes/Item';
+export {default as User} from './user/UserPage';
+export {default as Navbar} from './Components/ComponentHomes/navbar';
+export {CartContext, CartProvider, useCart} from '../Contexts/ProductsContext';
+export {default as Storage} from '../storage/Storage';

@@ -1,5 +1,6 @@
-import {useContext} from  "react";
-import {useState, useEffect} from "react";
+
+import {useState} from "react";
+import {useNavigate, Link} from "react-router-dom";
 import Input from "../ComponentsInput/componentInput";
 import Styles from "./FormSignin.module.css";
 
@@ -7,6 +8,7 @@ import Styles from "./FormSignin.module.css";
 function FormSignin(){
   const [name, setName] = useState("");
   const [pass, setPass] = useState("");
+  const navigate = useNavigate();
 
   const handleChangeName = (event: React.ChangeEvent<HTMLInputElement>) => {
     setName(event.target.value);
@@ -19,7 +21,7 @@ function FormSignin(){
     // gửi request lấy tất cả các tài khoảng và mật khẩu
     // check tài khoản có tồn tại tròng csdl
     // so sánh với mật khậu
-    
+    navigate("/");
   }
   return (
   <form action="" className={Styles.form} onSubmit={handleSubmit}>
@@ -40,6 +42,7 @@ function FormSignin(){
       />
       <br />
       <button type="submit">Đăng Nhập</button>
+      <span>Chưa co tài khoản? <Link to="/signup">Dăng ký</Link></span>
   </form>
   )
 }
