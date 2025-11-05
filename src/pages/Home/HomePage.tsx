@@ -54,7 +54,7 @@ function Home(){
     <div className="home">
     <Navbar></Navbar>
     <div className="container">
-    {datas.map(data => (<Item key={data.id} name={data.name} prag={data.prag} src={data.src} price={data.price}/>))}
+    {datas.map(data => (<Item key={data.id} id={data.id} name={data.name} prag={data.prag} src={data.src} price={data.price}/>))}
     </div>
     </div>
   )

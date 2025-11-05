@@ -1,21 +1,18 @@
 .navbar {
   display: flex;
   justify-content: space-between;
-  /* Cách logo và menu ra 2 bên */
   align-items: center;
-  /* Căn giữa theo chiều dọc */
   position: fixed;
   top: 0;
   left: 0;
-  width: 100%;
-  /* ✅ Chiếm toàn bộ chiều ngang */
+  right: 0;
+  /* ✅ Thay vì width: 100% */
+  /* width: 100%; */
+  /* (bạn có thể bỏ dòng này) */
   padding: 10px 40px;
-  font-size: 20px;
-  background-color: #d9534f;
-  /* Đỏ tươi, dễ nhìn */
-  color: white;
-  z-index: 1000;
-  /* Đè lên phần khác */
+  /* ...các thuộc tính khác... */
+  box-sizing: border-box;
+  /* Vẫn giữ dòng này */
 }
 
 .logo {
@@ -27,7 +24,7 @@
 /* Vùng chứa các link */
 .navbar .nav-links {
   display: flex;
-  gap: 30px;
+  gap: 20px;
   /* Khoảng cách giữa các link */
 }
 

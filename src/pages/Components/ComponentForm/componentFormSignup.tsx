@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
 import Input from "../ComponentsInput/componentInput";
-import Styles from "./FormSignin.module.css";
+import  "./Form.css";
 
 function FormSignup() {
   const [name, setName] = useState("");
@@ -48,7 +48,8 @@ function FormSignup() {
       pass : pass
     }
     // fetch("http://localhost:3000/api/auth/login", {method : "POST", body : JSON.stringify(data)});
-    
+    // Thêm isLoggedIn với true với localStorage
+  
     navigate("/signin"); 
 
 
@@ -56,7 +57,7 @@ function FormSignup() {
   };
 
   return (
-    <form className={Styles.form} onSubmit={handleSubmit}>
+    <form  onSubmit={handleSubmit}>
       <h3>Đăng ký</h3>
 
       <Input
@@ -92,7 +93,7 @@ function FormSignup() {
       <br />
       <h4 style={{display:"inline"}}>
       Đã có tài khoảng?</h4>
-      <h4 className={Styles.link} style={ {display:"inline"}}><Link to="/signin">Đăng nhập</Link></h4>
+      <h4 className="link" style={ {display:"inline"}}><Link to="/signin">Đăng nhập</Link></h4>
     </form>
   );
 }

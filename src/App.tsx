@@ -1,6 +1,6 @@
 // File App.jsx của bạn nên trông như thế này
 import {Link, Routes, Route} from 'react-router-dom'; 
-import { Home, Signin, Signup, User} from "./pages/index"; 
+import { Home, Signin, Signup, User, Cart} from "./pages/index"; 
 import './App.css'
 
 function App() {
@@ -11,7 +11,7 @@ function App() {
           <Route path="/signup" element={<Signup/>}></Route>
           <Route path="/signin" element={<Signin/>}></Route>
           <Route path="/user" element={<User/>}></Route>
-          <Route path ="/cart"></Route>
+          <Route path ="/cart" element={<Cart/>}></Route>
         </Routes>
       </div>
   )

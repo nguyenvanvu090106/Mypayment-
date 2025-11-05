@@ -1,0 +1,31 @@
+.cart-container {
+  background-color: #ece7ef;
+  /* màu nền nhẹ */
+  min-height: 100vh;
+  padding-top: 10px;
+  /* sát hơn với navbar */
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 60px;
+  /* đẩy nhẹ xuống khỏi navbar */
+}
+
+/* Nếu NavbarCart là fixed */
+.navbar-cart {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100px;
+  z-index: 10;
+}
+
+/* Khi đó thêm margin-top cho container để tránh bị che */
+.cart-container {
+  margin-top: 60px;
+  /* điều chỉnh bằng đúng chiều cao navbar */
+}

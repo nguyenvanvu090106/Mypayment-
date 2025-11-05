@@ -1,12 +1,15 @@
-import {createContext, useContext} from 'react'; 
+import {createContext, useContext, useState} from 'react'; 
 import React from 'react';
 import {Storage} from "../pages/index"; 
 // context quản lý sản phẩm trong giỏ hàng khi người dùng thêm vào 
 
 interface Product {
-  // id: number;
+  id: number;
   name: string;
+  src: string; 
   price: number;
+  count: number
+  total: number;
 }
 interface ICartContext {
   Products: Product[];
@@ -20,10 +23,10 @@ interface IProps {
 
 function CartProvider({ children }: IProps) {
   // lấy tất cả sản phẩm từ localstorage
-  const [Products, setProducts] = React.useState<Product[]>(()=>{
+  const [Products, setProducts] = useState<Product[]>(()=>{
     return Storage.get<Product[]>("CartProducts",[]);
 });
-
+  console.log("context",Products);
   return <CartContext.Provider value={{Products, setProducts}}>{children}</CartContext.Provider>; 
 }
 function useCart() {

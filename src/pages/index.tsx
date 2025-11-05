@@ -8,3 +8,6 @@ export {default as User} from './user/UserPage';
 export {default as Navbar} from './Components/ComponentHomes/navbar';
 export {CartContext, CartProvider, useCart} from '../Contexts/ProductsContext';
 export {default as Storage} from '../storage/Storage';
+export {default as Cart} from './cart/CartPage';
+export {default as NavbarCart} from './Components/ComponentCart/NavbarCart';
+export {default as ItemCart} from './Components/ComponentCart/ItemCart';

@@ -1,8 +1,9 @@
 
 import {useState} from "react";
 import {useNavigate, Link} from "react-router-dom";
+import { Storage } from "../../index";
 import Input from "../ComponentsInput/componentInput";
-import Styles from "./FormSignin.module.css";
+import  "./Form.css";
 
 
 function FormSignin(){
@@ -21,10 +22,11 @@ function FormSignin(){
     // gửi request lấy tất cả các tài khoảng và mật khẩu
     // check tài khoản có tồn tại tròng csdl
     // so sánh với mật khậu
+    Storage.set("isLoggedIn", true);
     navigate("/");
   }
   return (
-  <form action="" className={Styles.form} onSubmit={handleSubmit}>
+  <form action="" onSubmit={handleSubmit}>
     <h3>Đăng nhập</h3>  
       <Input
         label="Tên đăng nhập"

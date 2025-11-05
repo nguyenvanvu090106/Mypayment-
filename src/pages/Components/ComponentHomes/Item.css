@@ -87,3 +87,14 @@
   background-color: #0056b3;
   /* Màu xanh đậm hơn khi di chuột */
 }
+.quantityBtn:hover {
+  background-color: #e9ecef;
+  transform: scale(1.05);
+}
+.quantityValue {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  min-width: 24px;
+  text-align: center;
+}
